@@ -1,6 +1,6 @@
 Welcome to the DC-Mission-Template wiki!
 
-# usage
+# Usage
 To use the DC mission template, you need to make a copy of the mission template folder.
 Then change "Altis" in the folder name to the name used for your chosen map.
 You can now load this mission from the editor in the map you want.
