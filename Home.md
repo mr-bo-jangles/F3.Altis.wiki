@@ -1,11 +1,20 @@
 Welcome to the DC-Mission-Template wiki!
 
 # Usage
-To use the DC mission template, you need to make a copy of the mission template folder.
-Then change "Altis" in the folder name to the name used for your chosen map.
-You can now load this mission from the editor in the map you want.
+To use the Dog Company Mission Template, First download a copy of this repository from (here)[https://github.com/mr-bo-jangles/F3.Altis/archive/master.zip]
 
-Once you have successfully opened your new mission, you will see somewhere on the page that there is a group of units pre-placed for you.
-These are going to be your player units. Feel free to delete all the units that you do not require, but be careful. Every unit is individual and contains a special Init line based upon their group and unit type.
+Once you have this, you need to extract it to your "My Documents\Arma 3\missions" folder.
 
-Now you have selected your player units, you can move them and place enemy units as you would normally.
+Make sure that you rename the folder to F3.Altis as this will allow Arma 3 to pick it up as a mission that can be loaded in the editor for the Altis terrain.
+
+Now open up Arma 3, and open the editor. You will want to open the terrain that you would like to create a new mission on.
+
+Once you have your terrain, the very first thing you do is select the Merge button at the top of the Arma 3 Editor.
+
+In the merge window that comes up, you need to select Altis as the source terrain. You should now see F3, select it and press OK.
+
+You will now have a full set of units from each faction in your editor. Once you have this, save the mission and tab out to the desktop.
+
+You now need to copy some files from the F3.Altis folder to your new mission folder. You need to copy everything except mission.sqm to the new mission folder.
+
+Now your mission using the F3 framework and has the majority of the Dog Company configurations applied by default :)
